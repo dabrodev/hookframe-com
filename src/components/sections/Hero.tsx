@@ -6,7 +6,7 @@ import Image from "next/image";
 
 export function Hero() {
     return (
-        <section className="relative overflow-hidden pt-32 pb-32 md:pt-48 md:pb-40 min-h-[90vh] flex items-center">
+        <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-32 flex items-center">
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-primary/20 blur-[120px] rounded-full point-events-none" />
 
             <div className="container relative z-10 mx-auto px-6">
@@ -51,21 +51,17 @@ export function Hero() {
                         <div className="absolute inset-0 bg-gradient-to-tr from-primary/40 to-purple-500/20 rounded-[2rem] blur-3xl transform rotate-6" />
                         <div className="relative rounded-[2rem] overflow-hidden border border-white/20 shadow-[0_0_100px_rgba(0,0,0,0.5)] bg-black/50 aspect-[9/16] transform transition-transform hover:-translate-y-2 duration-500">
                             <Image
-                                src="/images/ugc_hook_reaction_1772298870599.png"
-                                alt="Viral Hook Example"
+                                src="/images/ugc_hook_fitness_1772299726844.png"
+                                alt="Visual Hook Example"
                                 fill
                                 className="object-cover"
                                 priority
                             />
-                            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent flex flex-col justify-end p-8">
+                            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent flex flex-col justify-end p-8 opacity-0 hover:opacity-100 transition-opacity duration-300">
                                 <div className="flex items-center gap-2 mb-3">
-                                    <span className="px-3 py-1 bg-white text-black text-[10px] font-black tracking-wider rounded-sm uppercase">Viral</span>
-                                    <span className="text-white/80 text-sm font-medium flex items-center gap-1">
-                                        <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" /></svg>
-                                        12.4M
-                                    </span>
+                                    <span className="px-3 py-1 bg-primary text-white text-[10px] font-black tracking-wider rounded-sm uppercase">Fitness / Lifestyle</span>
                                 </div>
-                                <p className="text-white font-bold text-xl leading-snug drop-shadow-lg">"WTF JUST HAPPENED? WHAT IS THAT?!"</p>
+                                <p className="text-white font-bold text-xl leading-snug drop-shadow-lg">High-Converting UGC Hook.</p>
                             </div>
                         </div>
                     </motion.div>
