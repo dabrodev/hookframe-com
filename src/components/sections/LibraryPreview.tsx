@@ -13,6 +13,10 @@ const libraryClips = [
     { src: "/images/ugc_hook_shock_car_1772300461923.png", views: "34.1M", category: "Shocking" },
     { src: "/images/ugc_hook_shock_sports_1772300476311.png", views: "18.5M", category: "Sports" },
     { src: "/images/ugc_hook_shock_street_1772300489824.png", views: "11.2M", category: "Street" },
+    { src: "/images/ugc_hook_surreal_bodybuilder_1772438799626.png", views: "45.8M", category: "Surreal / Sighting" },
+    { src: "/images/ugc_hook_surreal_portrait_1772439031997.png", views: "41.5M", category: "Surreal / Aesthetic" },
+    { src: "/images/ugc_hook_surreal_glitch_1772436194107.png", views: "51.2M", category: "Surreal / Glitch" },
+    { src: "/images/ugc_hook_hero_emotion_1772439258819.png", views: "38.9M", category: "Raw Emotion" },
 ];
 
 export function LibraryPreview() {

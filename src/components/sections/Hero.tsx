@@ -3,8 +3,22 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export function Hero() {
+    const pathname = usePathname();
+
+    const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+        if (pathname === "/") {
+            e.preventDefault();
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: "smooth" });
+                window.history.pushState({}, "", `/#${id}`);
+            }
+        }
+    };
     return (
         <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-32 flex items-center">
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-primary/20 blur-[120px] rounded-full point-events-none" />
@@ -33,12 +47,12 @@ export function Hero() {
                             </p>
                         </div>
                         <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                            <Button size="lg" className="h-14 px-8 text-base bg-white text-black hover:bg-white/90 rounded-full font-semibold transition-transform hover:scale-105 shadow-[0_0_40px_rgba(255,255,255,0.2)]">
+                            <Link href="/#waitlist" onClick={(e) => handleScroll(e, 'waitlist')} className="h-14 px-8 flex items-center justify-center text-base bg-white text-black hover:bg-white/90 rounded-full font-semibold transition-transform hover:scale-105 shadow-[0_0_40px_rgba(255,255,255,0.2)]">
+                                Become a Betatester
+                            </Link>
+                            <Link href="/library" className="h-14 px-8 flex items-center justify-center text-base rounded-full border border-white/10 bg-white/5 hover:bg-white/10 backdrop-blur-sm transition-colors text-white font-medium">
                                 Explore Library
-                            </Button>
-                            <Button size="lg" variant="outline" className="h-14 px-8 text-base rounded-full border-white/10 bg-white/5 hover:bg-white/10 backdrop-blur-sm transition-colors text-white font-medium">
-                                Watch Demo
-                            </Button>
+                            </Link>
                         </div>
                     </motion.div>
 
@@ -51,7 +65,7 @@ export function Hero() {
                         <div className="absolute inset-0 bg-gradient-to-tr from-primary/40 to-purple-500/20 rounded-[2rem] blur-3xl transform rotate-6" />
                         <div className="relative rounded-[2rem] overflow-hidden border border-white/20 shadow-[0_0_100px_rgba(0,0,0,0.5)] bg-black/50 aspect-[9/16] transform transition-transform hover:-translate-y-2 duration-500">
                             <Image
-                                src="/images/ugc_hook_fitness_1772299726844.png"
+                                src="/images/ugc_hook_hero_subway_1772439473120.png"
                                 alt="Visual Hook Example"
                                 fill
                                 className="object-cover"
@@ -59,9 +73,9 @@ export function Hero() {
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent flex flex-col justify-end p-8 opacity-0 hover:opacity-100 transition-opacity duration-300">
                                 <div className="flex items-center gap-2 mb-3">
-                                    <span className="px-3 py-1 bg-primary text-white text-[10px] font-black tracking-wider rounded-sm uppercase">Fitness / Lifestyle</span>
+                                    <span className="px-3 py-1 bg-primary text-white text-[10px] font-black tracking-wider rounded-sm uppercase">Bizarre / Surreal</span>
                                 </div>
-                                <p className="text-white font-bold text-xl leading-snug drop-shadow-lg">High-Converting UGC Hook.</p>
+                                <p className="text-white font-bold text-xl leading-snug drop-shadow-lg">Scroll-Stopping Sighting Hook.</p>
                             </div>
                         </div>
                     </motion.div>
